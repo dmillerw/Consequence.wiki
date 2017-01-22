@@ -84,6 +84,8 @@ font_renderer.draw_string("Z: " .. player.posZ, 5, 25, 0xFFFFFF)
 
 Finally, the fun part, drawing things to the screen. `font_renderer` has an aptly named function called `draw_string` which, surprisingly enough, draws the specified string to the screen at the specified position and color. For a full list of what variables and functions are available to you, check the Adapters section of the wiki
 
-And look, you're done!
+Finally, save your file, and go ahead and launch Minecraft. If you did everything correctly, you should see something like the image below. If not, check your log. Consequence will do its best to tell you if anything goes wrong, and roughly what went wrong.
 
 ![](http://i.imgur.com/eLZ6D7p.png)
+
+Hopefully this gives you a basic idea of how Consequence works. Be sure to check out the rest of the wiki for more in-depth information!
