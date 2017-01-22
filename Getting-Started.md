@@ -1,0 +1,1 @@
+Everything in Consequence revolves around the Event system built into MinecraftForge. Events fire at various times within the Minecraft game, and Modders can utilize their own code to act on those events and manipulate their outcome. It's a system that's fairly straight-forward, and is the easiest to use while still providing a great deal of power to the end user
