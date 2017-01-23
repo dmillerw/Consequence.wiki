@@ -36,9 +36,9 @@ function render_event(event)
     local font_renderer = client.get_font_renderer()
     local player = client.get_player()
 
-    font_renderer.draw_string("X: " .. player.x, 5,  5, 0xFFFFFF)
-    font_renderer.draw_string("Y: " .. player.y, 5, 15, 0xFFFFFF)
-    font_renderer.draw_string("Z: " .. player.z, 5, 25, 0xFFFFFF)
+    font_renderer:draw_string("X: " .. player:x, 5,  5, 0xFFFFFF)
+    font_renderer:draw_string("Y: " .. player:y, 5, 15, 0xFFFFFF)
+    font_renderer:draw_string("Z: " .. player:z, 5, 25, 0xFFFFFF)
 end
 ```
 
