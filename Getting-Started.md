@@ -36,9 +36,9 @@ function render_event(event)
     local font_renderer = client.get_font_renderer()
     local player = client.get_player()
 
-    font_renderer:draw_string("X: " .. player:x, 5,  5, 0xFFFFFF)
-    font_renderer:draw_string("Y: " .. player:y, 5, 15, 0xFFFFFF)
-    font_renderer:draw_string("Z: " .. player:z, 5, 25, 0xFFFFFF)
+    font_renderer:draw_string("X: " .. player.x, 5,  5, 0xFFFFFF)
+    font_renderer:draw_string("Y: " .. player.y, 5, 15, 0xFFFFFF)
+    font_renderer:draw_string("Z: " .. player.z, 5, 25, 0xFFFFFF)
 end
 ```
 
@@ -77,9 +77,9 @@ local player = client.get_player()
 This one is pretty simple, but we're just storing some useful things in local variables, instead of grabbing them again and again
 
 ```
-font_renderer.draw_string("X: " .. player.posX, 5,  5, 0xFFFFFF)
-font_renderer.draw_string("Y: " .. player.posY, 5, 15, 0xFFFFFF)
-font_renderer.draw_string("Z: " .. player.posZ, 5, 25, 0xFFFFFF)
+font_renderer:draw_string("X: " .. player.posX, 5,  5, 0xFFFFFF)
+font_renderer:draw_string("Y: " .. player.posY, 5, 15, 0xFFFFFF)
+font_renderer:draw_string("Z: " .. player.posZ, 5, 25, 0xFFFFFF)
 ```
 
 Finally, the fun part, drawing things to the screen. `font_renderer` has an aptly named function called `draw_string` which, surprisingly enough, draws the specified string to the screen at the specified position and color. For a full list of what variables and functions are available to you, check the Adapters section of the wiki
